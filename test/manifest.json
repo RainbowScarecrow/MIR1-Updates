@@ -1,12 +1,12 @@
 ﻿{
     "version":  "0.6.10",
     "channel":  "test",
-    "notes":  "MIR1 0.6.10 - Advanced Stopwatch DI/DO timeline and safety",
+    "notes":  "MIR1 0.6.10 - Advanced Stopwatch DI/DO Timeline (version metadata fix)",
     "minimum_updater_version":  "1.0.0",
     "package":  {
                     "path":  "MIR1-0.6.10.zip",
                     "url":  "https://raw.githubusercontent.com/RainbowScarecrow/MIR1-Updates/main/test/MIR1-0.6.10.zip",
-                    "sha256":  "604ffed984985312c2eae1b2479e8dee85ca59fec0251bb24a3f10ede857f154",
-                    "size":  24798285
+                    "sha256":  "dde0096c1c92a6077c917936addfbf4f0223f619976af399f83da3d7c38647b2",
+                    "size":  24798286
                 }
 }
