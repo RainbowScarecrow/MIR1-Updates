@@ -1,12 +1,12 @@
 ﻿{
-    "version":  "0.6.9",
+    "version":  "0.6.10",
     "channel":  "test",
-    "notes":  "MIR1 0.6.9 - Oscilloscope, COMTRADE, SIM acquisition, triggers and measurements",
+    "notes":  "MIR1 0.6.10 - Advanced Stopwatch DI/DO timeline and safety",
     "minimum_updater_version":  "1.0.0",
     "package":  {
-                    "path":  "MIR1-0.6.9.zip",
-                    "url":  "https://raw.githubusercontent.com/RainbowScarecrow/MIR1-Updates/main/test/MIR1-0.6.9.zip",
-                    "sha256":  "71cbb9b038c3ee5cafbe2d092a59e352b2e00df029b016177aeeb90fbede1d86",
-                    "size":  24765255
+                    "path":  "MIR1-0.6.10.zip",
+                    "url":  "https://raw.githubusercontent.com/RainbowScarecrow/MIR1-Updates/main/test/MIR1-0.6.10.zip",
+                    "sha256":  "604ffed984985312c2eae1b2479e8dee85ca59fec0251bb24a3f10ede857f154",
+                    "size":  24798285
                 }
 }

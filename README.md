@@ -9,4 +9,5 @@ Available channels:
 - stable: production updates
 
 Last prepared channel: test
-Last prepared version: 0.6.9
+Last prepared version: 0.6.10
+
