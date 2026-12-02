@@ -1,6 +1,6 @@
 ﻿{
     "version":  "0.6.10",
-    "channel":  "test",
+    "channel":  "stable",
     "notes":  "MIR1 0.6.10 - Advanced Stopwatch DI/DO Timeline (version metadata fix)",
     "minimum_updater_version":  "1.0.0",
     "package":  {
